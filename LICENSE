@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 Ruben Salas
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+MATERIAL DE TERCEROS / THIRD-PARTY MATERIAL
+
+Las skills incluidas en `.agents/skills/` y `.claude/skills/` contienen material
+de referencia derivado de proyectos de terceros, todos ellos bajo licencia MIT.
+Se redistribuyen aquí bajo esos mismos términos.
+
+1. `excalidraw-obsidian/references/type-definitions.md`
+   Definiciones de tipos TypeScript (`.d.ts`) extraídas de:
+   Obsidian Excalidraw Plugin — Copyright (c) Zsolt Viczian
+   https://github.com/zsviczian/obsidian-excalidraw-plugin
+   Licencia MIT.
+
+   Los demás archivos de `excalidraw-obsidian/references/` documentan la API
+   de ese mismo plugin y derivan de su documentación.
+
+2. `threejs-3d/references/threejs-oficial.txt`
+   Documentación oficial de three.js para modelos de lenguaje.
+   three.js — Copyright (c) 2010-2026 three.js authors
+   https://github.com/mrdoob/three.js
+   Licencia MIT.
+
+Las escenas 3D generadas con la skill `threejs-3d` cargan three.js en tiempo de
+ejecución desde un CDN; la librería no se incluye en este repositorio.

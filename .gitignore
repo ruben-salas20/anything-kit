@@ -1,0 +1,25 @@
+# --- Obsidian ---
+# Se versiona la LISTA de plugins (community-plugins.json) y su CONFIGURACIÓN (data.json),
+# no su código: son decenas de MB que no son míos y que engordarían el historial en cada
+# actualización. Al clonar, Obsidian ofrece reinstalar los plugins de la lista automáticamente.
+.obsidian/plugins/*/*
+!.obsidian/plugins/*/data.json
+
+# Estado de la interfaz: cambia en cada sesión y genera ruido en el historial
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Cachés y respaldos locales
+.obsidian/cache
+.obsidian/plugins/*/data.json.bak
+
+# Papelera de Obsidian
+.trash/
+
+# --- Claude Code ---
+# Configuración local del proyecto: no se comparte
+.claude/settings.local.json
+
+# --- Windows ---
+Thumbs.db
+desktop.ini
